@@ -26,3 +26,14 @@ export function enrichWeek(row: WeekRow) {
         region: config.region
     };
 }
+
+export function latestSundayISO(today = new Date()): string {
+    const d = new Date(today);
+    const day = d.getDay(); // 0 = Sunday
+    d.setDate(d.getDate() - day);
+
+    const yyyy = d.getFullYear();
+    const mm = String(d.getMonth() + 1).padStart(2, "0");
+    const dd = String(d.getDate()).padStart(2, "0");
+    return `${yyyy}-${mm}-${dd}`;
+}

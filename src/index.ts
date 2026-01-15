@@ -1,7 +1,7 @@
 import express from "express";
 import cors from "cors";
-import { config, weeks } from "./data";
-import { enrichWeek, isSunday } from "./utils"
+import { config, weeks, lastYearActuals } from "./data";
+import { enrichWeek, isSunday, latestSundayISO } from "./utils"
 import { WeekRow } from "./models";
 
 import { users, requireUser } from "./auth";
@@ -46,6 +46,11 @@ app.get("/config", (req, res) => {
   });
 });
 
+app.get("/kpis", (req, res) => {
+  requireUser(req);
+  res.json({ currentWeekEnding: latestSundayISO() });
+});
+
 app.get("/weeks", (req, res) => {
   const user = requireUser(req);
 
@@ -60,6 +65,11 @@ app.get("/weeks", (req, res) => {
   );
 
   res.json(filtered);
+});
+
+app.get("/weeks/last-year", (req, res) => {
+  requireUser(req);
+  res.json(lastYearActuals);
 });
 
 app.post("/weeks", (req, res) => {

@@ -11,3 +11,8 @@ export interface WeekRow {
   revenuePerFte?: number;      
   openOrders?: number;         
 }
+
+export interface LastYearRevenue {
+  weekEnding: string;              
+  actualRevenue: number;          
+}
