@@ -17,11 +17,11 @@ export const weeks: WeekRow[] = [
 ];
 
 export const lastYearActuals: LastYearRevenue[] = [
-  { weekEnding: "2025-12-21", actualRevenue: 100000 },
-  { weekEnding: "2025-12-28", actualRevenue: 118000 },
-  { weekEnding: "2026-01-04", actualRevenue: 121000 },
-  { weekEnding: "2026-01-11", actualRevenue: 119000 },
-  { weekEnding: "2026-01-18", actualRevenue: 123000 },
-  { weekEnding: "2026-01-25", actualRevenue: 126000 },
-  { weekEnding: "2026-02-01", actualRevenue: 129000 }
+  { weekEnding: "2024-12-22", actualRevenue: 100000 },
+  { weekEnding: "2024-12-29", actualRevenue: 118000 },
+  { weekEnding: "2025-01-05", actualRevenue: 121000 },
+  { weekEnding: "2025-01-12", actualRevenue: 119000 },
+  { weekEnding: "2025-01-19", actualRevenue: 123000 },
+  { weekEnding: "2025-01-26", actualRevenue: 126000 },
+  { weekEnding: "2025-02-02", actualRevenue: 129000 }
 ];
